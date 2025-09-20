@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="uk">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>ДЗ 14.1. Розробка адаптивного макету з використанням Bootstrap</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="./static/css/style.css" rel="stylesheet">
+</head>
+
+<body>
+    <header class="py-2 py-lg-3 mb-3 sticky-top shadow-sm bg-body-tertiary">
+        <div class="container">
+            <nav class="navbar navbar-expand-lg navbar-light">
+                <a class="navbar-brand fw-semibold" href="/">Grynevych</a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#topNav" aria-controls="topNav" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="topNav">
+                    <ul class="navbar-nav ms-auto gap-lg-2">
+                        <li class="nav-item"><a class="nav-link" href="#">Home</a></li>
+                        <li class="nav-item dropdown" data-bs-auto-close="outside">
+                            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">Categories</a>
+                            <ul class="dropdown-menu">
+                                <li><a class="dropdown-item" href="#">News</a></li>
+                                <li class="dropdown-submenu dropstart">
+                                    <a class="dropdown-item dropdown-toggle" href="#" aria-expanded="false">Articles</a>
+                                    <ul class="dropdown-menu">
+                                        <li><a class="dropdown-item" href="#">Frontend</a></li>
+                                        <li><a class="dropdown-item" href="#">Backend</a></li>
+                                        <li><a class="dropdown-item" href="#">DevOps</a></li>
+                                    </ul>
+                                </li>
+                                <li><a class="dropdown-item" href="#">Contacts</a></li>
+                            </ul>
+                        </li>
+                        <li class="nav-item"><a class="nav-link" href="#form">Form</a></li>
+                    </ul>
+                </div>
+            </nav>
+        </div>
+    </header>
+    <main class="container mb-4">
+        <div class="row g-3 g-md-4">
+            <aside class="col-12 col-md-4 col-lg-3 order-2 order-md-1">
+                <div class="section-card p-3 h-100">
+                    <div class="block-title mb-2">Slider</div>
+                    <div id="leftSlider" class="left-slider carousel slide" data-bs-ride="carousel">
+                        <div class="carousel-indicators">
+                            <button type="button" data-bs-target="#leftSlider" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+                            <button type="button" data-bs-target="#leftSlider" data-bs-slide-to="1" aria-label="Slide 2"></button>
+                            <button type="button" data-bs-target="#leftSlider" data-bs-slide-to="2" aria-label="Slide 3"></button>
+                            <button type="button" data-bs-target="#leftSlider" data-bs-slide-to="3" aria-label="Slide 4"></button>
+                        </div>
+                        <div class="carousel-inner">
+                            <div class="carousel-item active">
+                                <img src="https://picsum.photos/seed/b1/600/900" class="d-block w-100" alt="img-1">
+                            </div>
+                            <div class="carousel-item">
+                                <img src="https://picsum.photos/seed/b2/600/900" class="d-block w-100" alt="img-2">
+                            </div>
+                            <div class="carousel-item">
+                                <img src="https://picsum.photos/seed/b3/600/900" class="d-block w-100" alt="img-3">
+                            </div>
+                            <div class="carousel-item">
+                                <img src="https://picsum.photos/seed/b4/600/900" class="d-block w-100" alt="img-4">
+                            </div>
+                        </div>
+                        <button class="carousel-control-prev" type="button" data-bs-target="#leftSlider" data-bs-slide="prev">
+                            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                            <span class="visually-hidden">Previous</span>
+                        </button>
+                        <button class="carousel-control-next" type="button" data-bs-target="#leftSlider" data-bs-slide="next">
+                            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                            <span class="visually-hidden">Next</span>
+                        </button>
+                    </div>
+                </div>
+            </aside>
+            <section class="col-12 col-md-8 col-lg-6 order-1 order-md-2">
+                <div class="section-card p-3">
+                    <div class="block-title mb-2">Main content</div>
+                    <div class="accordion" id="mainAccordion">
+                        <div class="accordion-item">
+                            <h2 class="accordion-header" id="h1">
+                                <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#c1" aria-expanded="true" aria-controls="c1">Panel #1</button>
+                            </h2>
+                            <div id="c1" class="accordion-collapse collapse show" aria-labelledby="h1" data-bs-parent="#mainAccordion">
+                                <div class="accordion-body">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Inventore optio deserunt recusandae molestias adipisci tenetur nesciunt labore voluptatem repellendus eum debitis excepturi impedit, corrupti sit harum, at officia nihil esse quo ab totam numquam dolor necessitatibus quibusdam? Non soluta velit deserunt cumque quis quae quas molestiae quibusdam dicta repellendus, veritatis porro magnam iusto dolor ratione eligendi exercitationem ut similique voluptate adipisci, quasi et? Veritatis perferendis, ducimus beatae minima repudiandae dolorem voluptate eveniet iusto inventore culpa assumenda ipsa adipisci aliquam voluptatum incidunt corporis perspiciatis nesciunt amet id. Omnis facilis maiores enim sapiente eveniet! Libero, voluptates expedita impedit molestiae vero assumenda? Dignissimos exercitationem impedit facere earum eaque, dolores rem, tempore repellendus possimus sint assumenda minima veritatis sed fugit ullam saepe voluptatibus rerum corporis nesciunt facilis incidunt vel vero numquam at? Aliquam fugiat aperiam nulla dicta excepturi quos eum, sequi rerum obcaecati eos optio odio perferendis consectetur enim. Asperiores aliquid nesciunt quas nulla adipisci ut, vel commodi voluptatum nemo, reiciendis repudiandae, consequatur molestias fugiat. Exercitationem, perspiciatis. Eos unde dicta placeat optio repellendus quas enim excepturi exercitationem autem saepe deleniti accusantium, animi, fugit dolores numquam. Nobis rem, pariatur ipsum architecto et, optio quisquam, alias eveniet nemo ipsa laboriosam illum similique. Magnam repellat cupiditate deleniti praesentium veniam blanditiis, ea minus animi, aspernatur consectetur, exercitationem sapiente facilis unde maxime. Commodi blanditiis nemo aliquid eos quos magnam amet perferendis consequatur incidunt quia eius exercitationem, architecto deleniti saepe labore sapiente nulla alias fuga voluptatem, culpa accusantium itaque dicta, perspiciatis at. Ullam iste quia ut aspernatur, molestiae voluptates repellat! Tempora consequatur ab earum facere ea blanditiis quibusdam aliquid? Necessitatibus, magnam omnis harum ullam rem quod sit architecto ducimus et id? Amet atque odio cupiditate hic optio dolore eaque quisquam at iste illo, sed vel necessitatibus? Expedita nihil architecto nesciunt laborum, soluta laboriosam, fugit iste dolorem vero consequuntur dolor velit quidem ratione molestiae sed accusamus earum quasi omnis aut. Enim asperiores nihil distinctio. Repellendus explicabo saepe nostrum odit earum ducimus tempore eaque minima ab cumque consectetur fuga itaque vel tenetur dicta autem aperiam exercitationem, mollitia iusto ex deleniti? Laboriosam facilis ab sequi laudantium minus maiores nemo fuga quod vero eaque ipsum doloremque provident, inventore necessitatibus facere error fugit rem autem molestiae officiis numquam dolor labore! Libero sapiente modi obcaecati culpa quidem repellendus, ducimus, molestias quod tempore ipsum laudantium, nihil consequuntur asperiores non est iste hic alias quibusdam itaque distinctio error? Eveniet aut id tempore doloribus excepturi quam soluta. Provident suscipit sunt exercitationem amet quasi molestiae magni accusamus quo quas quia quaerat ratione earum labore velit ipsum corporis nisi, quae officiis magnam culpa illum repellendus? Sunt exercitationem consequuntur unde. Recusandae tempore quod quaerat, optio ad eaque aut qui obcaecati et nam quisquam temporibus dolores corrupti aliquam consequuntur atque mollitia nisi enim quia nostrum voluptatem praesentium unde, rerum saepe? Inventore doloremque earum, quos assumenda quibusdam ipsam minima unde et, cumque exercitationem perspiciatis ad illum architecto ullam? Alias quis sed illo ut, cum debitis assumenda consequuntur tempora ratione maiores eum nostrum rerum nihil earum numquam possimus sint saepe animi cumque consequatur praesentium dolor?</div>
+                            </div>
+                        </div>
+                        <div class="accordion-item">
+                            <h2 class="accordion-header" id="h2">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#c2" aria-expanded="false" aria-controls="c2">Panel #2</button>
+                            </h2>
+                            <div id="c2" class="accordion-collapse collapse" aria-labelledby="h2" data-bs-parent="#mainAccordion">
+                                <div class="accordion-body">Lorem ipsum dolor sit amet consectetur, adipisicing elit. Rerum, reprehenderit reiciendis. Itaque non dignissimos hic voluptates enim aliquid cumque aut quia quisquam id? Excepturi voluptatem quae unde libero aperiam veniam praesentium ea vero provident vel eligendi pariatur rem, nostrum quaerat mollitia. Nobis ab cupiditate saepe fugit eum ratione, veritatis voluptates vel maiores suscipit et. Nesciunt, nulla dolorum nisi, accusantium voluptatibus quo molestiae error itaque vel quae libero omnis tempora deserunt? Laudantium quam aperiam, pariatur rem eaque labore, non nesciunt, mollitia est sint tempora vero laborum. Debitis nihil est, et repellendus ipsa dolorum aspernatur beatae impedit quasi recusandae doloribus, quod, officia alias molestiae officiis veritatis nemo temporibus? Distinctio cumque voluptatibus alias quaerat libero minus rem deleniti? Asperiores consequuntur harum tenetur, accusantium ab unde aut hic molestias nihil. Repellat eum qui cum nemo nam magni sed nesciunt labore earum explicabo, amet odit animi quidem ex a minus in, sit iste cumque vitae fugit perspiciatis? Molestiae debitis necessitatibus natus, tempora quae, consequatur molestias earum illo quia vero a maxime exercitationem accusantium. Dicta unde ullam quasi laboriosam explicabo aliquid optio, blanditiis quos quisquam hic placeat mollitia vitae eveniet dolor sapiente nam eos sint iure cumque! Et, voluptatem nemo nulla molestiae nesciunt inventore eaque eveniet eius doloremque omnis est voluptas incidunt nihil eos error similique? Distinctio minus quod adipisci sit pariatur ipsam quae vitae eaque ea cum molestias fuga fugit, reprehenderit voluptatum quam temporibus provident, aperiam dolores tempore? Facere praesentium quisquam, quasi, dignissimos saepe ipsam voluptatem numquam repellendus asperiores voluptatum accusamus ipsa dolor dolore harum velit tempora reiciendis vero soluta nulla accusantium hic fugiat provident nesciunt? Ab fuga est, amet explicabo odio impedit iusto eaque rerum tempore placeat provident corporis in voluptates, commodi dolorem quos itaque error nobis quam modi suscipit. Quas quaerat labore maiores sint nulla? Eaque cumque atque laudantium? Nesciunt sint incidunt inventore dignissimos quaerat ut iusto dolor voluptatem quam ea voluptates laboriosam expedita eligendi tempora quo in deserunt, itaque nisi sequi voluptatibus! Ut blanditiis sed eligendi odio. Amet, quaerat magni delectus quo illum, sequi quidem soluta corporis harum nisi reiciendis libero voluptas pariatur doloribus dolorum quam sed nulla modi ipsa. Eius incidunt a quaerat voluptates accusamus aperiam quidem quo nisi obcaecati unde? Dolore omnis, ex praesentium veritatis minus sequi unde cupiditate dolorem ut laboriosam modi ad quibusdam alias veniam provident? Quo veritatis vitae, quisquam sapiente obcaecati odit nostrum repudiandae molestiae repellat atque. Modi debitis libero doloremque tenetur possimus labore, mollitia nobis, aliquam omnis repellat voluptates natus voluptatibus aperiam dignissimos ratione maiores quis autem? Ullam, expedita sapiente? Sed quod eligendi nobis corrupti consequatur, distinctio rerum quasi sapiente, consectetur minima laudantium tempora optio architecto quisquam omnis incidunt unde atque iure nam dolorem. Dolorem iste aperiam maxime! Unde laborum odit repellat quo aut, aliquid sequi! Eius quibusdam pariatur nostrum quo iusto harum itaque praesentium animi excepturi quam non architecto est obcaecati atque aliquam corrupti ut, vitae nam recusandae exercitationem id quasi doloribus adipisci. Ratione beatae delectus, consequatur saepe quos similique architecto, dolorum dolores, perspiciatis eum optio dicta autem? Voluptates numquam doloremque eaque unde id ducimus.</div>
+                            </div>
+                        </div>
+                        <div class="accordion-item">
+                            <h2 class="accordion-header" id="h3">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#c3" aria-expanded="false" aria-controls="c3">Panel #3</button>
+                            </h2>
+                            <div id="c3" class="accordion-collapse collapse" aria-labelledby="h3" data-bs-parent="#mainAccordion">
+                                <div class="accordion-body">Lorem ipsum dolor sit, amet consectetur adipisicing elit. Quibusdam odit explicabo, placeat nostrum hic cupiditate tenetur distinctio quas facilis aut eius deleniti autem culpa eum eveniet dicta molestiae. Odit ex suscipit sapiente eligendi voluptatum? Deleniti quos dicta aspernatur, tempore mollitia odio eum libero doloremque velit autem incidunt nisi nesciunt laboriosam doloribus sint debitis, possimus facere? Dolore excepturi nihil eligendi minus at a neque sunt harum placeat, iste possimus omnis dignissimos mollitia consequatur quae hic modi nam saepe debitis perspiciatis quasi eveniet deleniti. Ad quibusdam explicabo libero. Tempora repudiandae, perferendis repellat ex adipisci vitae magni! Repudiandae sequi perferendis nesciunt quae debitis cum adipisci facilis inventore, praesentium nostrum vel voluptates sint distinctio molestiae esse libero ad temporibus? Odio necessitatibus placeat, natus assumenda saepe atque animi sed fuga soluta tenetur id nobis repellendus dicta. Consequatur quos, sit tenetur provident consectetur eum! Fugit obcaecati tempora commodi sequi reiciendis possimus perspiciatis perferendis enim suscipit autem? Autem veritatis natus culpa sit unde tempore porro tempora. Animi sit sapiente tempora voluptatum, expedita deleniti dolore inventore ex illum veritatis suscipit atque architecto qui dolorum libero! Alias dolores odit, ut, reiciendis minus in consequuntur recusandae magnam ducimus voluptas aperiam adipisci quam magni perferendis sit pariatur vitae eaque unde explicabo harum nisi. Cum adipisci non nulla dignissimos aliquam. Suscipit non exercitationem facere enim veniam error id quasi, accusamus sapiente tempore, cum doloremque perspiciatis adipisci excepturi quibusdam cupiditate, autem corporis omnis quam dolorum temporibus labore explicabo laudantium. Aliquam error excepturi consequatur adipisci! Eius praesentium quam quis minus commodi quas totam, odio voluptatibus ea cupiditate impedit quos vel reiciendis quibusdam error iste dolores fugiat assumenda dolorem dolor. Tenetur maxime architecto, deserunt soluta aspernatur libero maiores culpa inventore laboriosam atque ex nobis. Quisquam deserunt blanditiis fuga repellat vitae neque totam modi laudantium vero eaque nostrum obcaecati molestias ipsam, sint natus nihil officiis asperiores itaque iure accusamus, sed ea? Cupiditate sit quisquam mollitia commodi. Consectetur incidunt eaque delectus asperiores nam consequatur at, natus aliquid dicta vero voluptatum, deleniti nihil numquam ipsam dignissimos. Perspiciatis, eaque alias unde pariatur quam, beatae sit voluptate repudiandae suscipit corrupti ducimus, quo quod? At pariatur ut illum odio earum blanditiis, aperiam recusandae tenetur qui facere inventore distinctio aspernatur temporibus ad, veniam cum excepturi consectetur placeat tempora modi quibusdam voluptatem. Ducimus nemo molestiae adipisci maiores, sit nostrum deleniti ipsam accusantium et quo non possimus in hic. Minus labore ducimus repellat aliquam dolor distinctio illum vel fuga maiores, nesciunt in reiciendis, perferendis debitis aut veritatis aperiam voluptate quidem molestias sit quae? Eaque exercitationem voluptatibus voluptatem accusamus quisquam voluptates incidunt enim cumque hic sunt quia illum perspiciatis, molestiae veritatis iste explicabo quam nesciunt et saepe iure unde obcaecati reprehenderit, reiciendis consectetur. Sapiente distinctio recusandae rerum reprehenderit aliquam assumenda officia? Nulla ipsam placeat ad quod fugit sunt, exercitationem ullam laboriosam excepturi autem mollitia sint, eaque eligendi beatae quasi id vitae similique error vel? Assumenda saepe quasi quis omnis ratione, dolor est beatae velit. Atque voluptatum consectetur tempore quidem tenetur, enim officiis ipsam maiores aperiam possimus doloremque, et aut ut. Eum eligendi atque perspiciatis sunt!</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <aside id="form" class="col-12 col-lg-3 order-3">
+                <div class="section-card p-3 h-100">
+                    <div class="block-title mb-2">Form</div>
+                    <form class="needs-validation" novalidate>
+                        <div class="mb-3">
+                            <label for="fullName" class="form-label">Full name</label>
+                            <input type="text" id="fullName" class="form-control" placeholder="Name Surname" required>
+                            <div class="invalid-feedback">Enter your name.</div>
+                        </div>
+                        <div class="mb-3">
+                            <label for="email" class="form-label">Email</label>
+                            <input type="email" id="email" class="form-control" placeholder="name@example.com" required>
+                        </div>
+                        <div class="mb-3">
+                            <label for="phone" class="form-label">Phone</label>
+                            <input type="tel" id="phone" class="form-control" placeholder="+380xxxxxxxxx" pattern="\+?\d{10,13}" required>
+                            <div class="form-text form-help">In the format +380…</div>
+                        </div>
+                        <div class="mb-3">
+                            <label for="topic" class="form-label">Subject</label>
+                            <select id="topic" class="form-select" required>
+                                <option value="" selected disabled>Choose a subject</option>
+                                <option>Question</option>
+                                <option>Cooperation</option>
+                                <option>Support</option>
+                            </select>
+                        </div>
+                        <div class="mb-3">
+                            <label for="message" class="form-label">Message</label>
+                            <textarea id="message" rows="4" class="form-control" required></textarea>
+                        </div>
+                        <div class="d-flex gap-2">
+                            <button class="btn btn-primary" type="submit">Send</button>
+                            <button class="btn btn-warning" type="reset">Reset</button>
+                        </div>
+                    </form>
+                </div>
+            </aside>
+        </div>
+    </main>
+    <footer class="py-3 mt-auto">
+        <div class="container">
+            <div class="d-flex justify-content-between align-items-center">
+                <span class="text-muted">© 2025 Grynevych</span>
+                <a class="link-secondary" href="#">Back to top ↑</a>
+            </div>
+        </div>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="./static/js/main.js"></script>
+</body>
+
+</html>
